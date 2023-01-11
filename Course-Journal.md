@@ -1,6 +1,6 @@
 # 0.0 Journal Template
 
-### Objective:
+### Objective
 * 
 * 
 
