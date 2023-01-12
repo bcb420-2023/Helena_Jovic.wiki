@@ -1,1 +1,0 @@
-Due 1pm on Friday, January 13th, worth 5%. 
