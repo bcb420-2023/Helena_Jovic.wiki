@@ -1,5 +1,5 @@
 ## Welcome! 
-tags: ["bcb420"]
+tags: [bcb420](https://github.com/bcb420-2023/Helena_Jovic/wiki/Category%3Abcb420)
 
 This wiki will be used to document my progress in BCB420 Computational Systems Biology during the Winter 2023 term.
 
