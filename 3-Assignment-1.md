@@ -1,8 +1,8 @@
+# Select an Expression Data Set
 ### Objective
 * Select an expression dataset
 * Prepare a Notebook that will produce a clean, normalized dataset that will be used for the remaining assignments in this course.
 
-# Select an Expression Data Set
 ### Time Management
 
 Date Started: 2022-02-09  
