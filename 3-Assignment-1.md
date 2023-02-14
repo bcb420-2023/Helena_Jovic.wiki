@@ -1,7 +1,6 @@
 # Select an Expression Data Set
 ### Objective
 * Select an expression dataset
-* Prepare a Notebook that will produce a clean, normalized dataset that will be used for the remaining assignments in this course.
 
 ### Time Management
 
@@ -27,3 +26,26 @@ I visited the GEO website (https://www.ncbi.nlm.nih.gov/geo/) and navigated to t
 
 ### Issues
 I had issues with the 'GEOmetadb.sqlite' file when following the procedure described in Lecture 3: Finding Expression Data so I searched for my dataset manually. Initially, the first dataset I selected was not suitable for the assignment because there was no supplemental file containing count data. 
+
+# Clean the data and map to HUGO symbols
+
+### Objective
+* Prepare a Notebook that will produce a clean, normalized dataset that will be used for the remaining assignments in this course.
+
+### Time Management
+
+Date Started: 2022-02-12  
+Data Completed: 2022-02-13
+Estimated Time: 3 hours  
+Actual Time: 5 hours 
+
+### Procedure
+
+
+### Course Notes
+
+
+### Workflow
+
+
+### Issues
