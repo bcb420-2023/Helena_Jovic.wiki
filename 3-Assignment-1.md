@@ -35,7 +35,7 @@ I had issues with the 'GEOmetadb.sqlite' file when following the procedure descr
 ### Time Management
 
 Date Started: 2022-02-12  
-Data Completed: 2022-02-13
+Data Completed: 2022-02-13  
 Estimated Time: 3 hours  
 Actual Time: 5 hours 
 
@@ -49,3 +49,49 @@ Actual Time: 5 hours
 
 
 ### Issues
+
+# Apply Normalization
+### Objective
+* Prepare a Notebook that will produce a clean, normalized dataset that will be used for the remaining assignments in this course.
+
+### Time Management
+
+Date Started: 2022-02-12  
+Data Completed: 2022-02-13  
+Estimated Time: 3 hours  
+Actual Time: 5 hours 
+
+### Procedure
+
+
+### Course Notes
+
+
+### Workflow
+
+
+### Issues
+
+#Interpret, and document
+### Objective
+* Answer all questions required for assignment 1
+
+### Time Management
+
+Date Started: 2022-02-13  
+Data Completed: 2022-02-13
+Estimated Time: 30 minutes for answering questions    
+Actual Time: 30 minutes + time spent on previous tasks in assignment 1
+
+### Procedure
+1. Read the paper
+2. Complete all data cleaning and normalization techniques
+
+### Questions and Answers
+1. What are the control and test conditions of the dataset?
+2. Why is the dataset of interest to you?
+3. Were there expression values that were not unique for specific genes? How did you handle these?
+4. Were there expression values that could not be mapped to current HUGO symbols?
+5. How many outliers were removed?
+6. How did you handle replicates?
+7. What is the final coverage of your dataset?
