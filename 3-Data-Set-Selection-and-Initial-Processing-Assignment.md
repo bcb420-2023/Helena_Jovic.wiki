@@ -1,13 +1,14 @@
 ### Objective
-* Prepare a Notebook that will produce a clean, normalized dataset that will be used for the remaining assignments in this course.
 * Select an expression dataset
+* Prepare a Notebook that will produce a clean, normalized dataset that will be used for the remaining assignments in this course.
 
+# Select an Expression Data Set
 ### Time Management
 
 Date Started: 2022-02-09  
-Data Completed: 2022-02-  
+Data Completed: 2022-02-12  
 Estimated Time: 3 hours  
-Actual Time:  
+Actual Time: 10 hours 
 
 ### Procedure
 1. Select an Expression Data Set. Choose a dataset of native, healthy human cells or tissue.
@@ -21,8 +22,7 @@ Actual Time:
 * Choose a gene expression platform like microarrays
 * We want expression datasets with good coverage; not much older than ten years (quality!); with sufficient numbers of replicates; collected under interesting conditions; mapped to unique human gene identifiers.
 
-### Result
-* ...
-* ...
+## Workflow
+I had issues with the 'GEOmetadb.sqlite' file when following the procedure described in Lecture 3: Finding Expression Data so I searched for my dataset manually. I visited the GEO website (https://www.ncbi.nlm.nih.gov/geo/) and navigated to the Browse Contents tab, and clicked on "Series". Then I filtered my query search in the Builder using the following filters: (((((count[Description]) AND txt[Description]) AND homo sapiens[Organism]) AND ("2013/01/01"[Publication Date] : "3000"[Publication Date]))) AND HIV[Title]. This yielded a total of 5 results, and I chose the first result Accession Number: GSE184320 "Loss of skin and mucosal CXCR3+ resident memory T cells causes irreversible tissue-confined immunodeficiency in HIV" because it seemed the most interesting to me. The dataset was submitted on Sep 16, 2021, uses the Illumina HiSeq 4000 (Homo sapiens) platform and has three replicates for each group out of 28 samples. 
 
-
+Initially, the first dataset I selected was not suitable for the assignment because there was no supplemental file containing count data. 
