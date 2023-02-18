@@ -22,7 +22,14 @@ Actual Time: 10 hours
 * We want expression datasets with good coverage; not much older than ten years (quality!); with sufficient numbers of replicates; collected under interesting conditions; mapped to unique human gene identifiers.
 
 ### Workflow
-I visited the GEO website (https://www.ncbi.nlm.nih.gov/geo/) and navigated to the Browse Contents tab, and clicked on "Series". Then I filtered my query search in the Builder using the following filters: (((((count[Description]) AND txt[Description]) AND homo sapiens[Organism]) AND ("2013/01/01"[Publication Date] : "3000"[Publication Date]))) AND HIV[Title]. This yielded a total of 5 results, and I chose the first result Accession Number: GSE184320 "Loss of skin and mucosal CXCR3+ resident memory T cells causes irreversible tissue-confined immunodeficiency in HIV" because it seemed the most interesting to me. The dataset was submitted on Sep 16, 2021, uses the Illumina HiSeq 4000 (Homo sapiens) platform and has three replicates for each group out of 28 samples. 
+**Choose dataset** 
+* Visited the GEO website (https://www.ncbi.nlm.nih.gov/geo/) and navigated to the Browse Contents tab, and clicked on "Series".
+* Filtered my query search in the Builder using the following filters: (((((count[Description]) AND txt[Description]) AND homo sapiens[Organism]) AND ("2013/01/01"[Publication Date] : "3000"[Publication Date]))) AND HIV[Title].
+* This yielded a total of 5 results, and I chose the first result Accession Number: GSE184320 "Loss of skin and mucosal CXCR3+ resident memory T cells causes irreversible tissue-confined immunodeficiency in HIV" because it seemed the most interesting to me.
+* The dataset was submitted on Sep 16, 2021, uses the Illumina HiSeq 4000 (Homo sapiens) platform and has three replicates for each group out of 28 samples. 
+
+**Read paper associated with selected dataset**:
+* Citation: Saluzzo S, Pandey RV, Gail LM, Dingelmaier-Hovorka R et al. Delayed antiretroviral therapy in HIV-infected individuals leads to irreversible depletion of skin- and mucosa-resident memory T cells. Immunity 2021 Dec 14;54(12):2842-2858.e5. PMID: [34813775](https://0-www-ncbi-nlm-nih-gov.brum.beds.ac.uk/pubmed/34813775)
 
 ### Issues
 I had issues with the 'GEOmetadb.sqlite' file when following the procedure described in Lecture 3: Finding Expression Data so I searched for my dataset manually. Initially, the first dataset I selected was not suitable for the assignment because there was no supplemental file containing count data. 
@@ -39,16 +46,13 @@ Data Completed: 2022-02-13
 Estimated Time: 3 hours  
 Actual Time: 5 hours 
 
-### Procedure
-
-
-### Course Notes
-
-
 ### Workflow
-
+* Dataset already included HGNC gene symbols and EnsemblIDs, decided to map EnsemblIDs anyways using ensembl as a tool for identifier mapping.
+* This resulted in 670 identifiers that did not match to current HUGO mapping, which is about 5% of the total number of genes. I decided to remove these genes.
+* Dataset contained 3 genes that map to the same HGNC symbol (CYB561D2 has 2 duplicates, HSPA14 has 4 duplicates, COG8 has 2 duplicates. I decided to keep them in the dataset, to not harm the analysis. Removing duplicates can introduce differences where they don’t exist and potential bias on some algorithms. Since there are so few, I think keeping them or removing them would've been fine.
 
 ### Issues
+* When downloading the supplemental files from GEO using the `getGEOSuppFiles` function, I continuously ran into issues where the second file would take too long to download and the script would quit. This happened using Docker as well. I solved this by using the `filter_regex = ".txt"` parameter in my code, to only download the relevant counts file for this assignment. 
 
 # Apply Normalization
 ### Objective
@@ -61,14 +65,10 @@ Data Completed: 2022-02-13
 Estimated Time: 3 hours  
 Actual Time: 5 hours 
 
-### Procedure
-
-
-### Course Notes
-
-
 ### Workflow
-
+* Used TMM normalization technique following procedure outline in lecture 4 part 2
+* Included box, density and MDS plots for comparison purposes of the orginal dataset and the normalized dataset
+* Did not find any outliers 
 
 ### Issues
 
@@ -95,3 +95,6 @@ Actual Time: 30 minutes + time spent on previous tasks in assignment 1
 5. How many outliers were removed?
 6. How did you handle replicates?
 7. What is the final coverage of your dataset?
+
+### Conclusion
+A total of 46500 genes were removed from the dataset. The final dataset represents 20% of the original dataset. The number of samples remains 16.
