@@ -39,3 +39,9 @@ DisGeNET uses several standard identifiers for genes and diseases, including Ent
 ### Conclusion
 
 DisGeNET aims to cover all disease areas, with special care on the integration and standardization of data and to provide open access to knowledge of genes associated with human diseases. An important aspect of the DisGeNET toolkit is to support different types of users. The database includes gene-disease associations mined from MEDLINE via a NLP-based approach, as the scientific literature represents a rich, up-to-date source of knowledge on disease genes. Overall, the DisGeNET toolkit aims to aid in the exploration and interpretation of data on the genetic determinants of disease for personalized medicine.
+
+### References
+
+1. Janet Piñero, Josep Saüch, Ferran Sanz, and Laura I. Furlong. 2021. The DisGeNET Cytoscape app: Exploring and Visualizing Disease Genomics Data. Computational and Structural Biotechnology Journal 19 (2021), 2960–2967. DOI:http://dx.doi.org/10.1016/j.csbj.2021.05.015 
+2. Piñero J, Queralt-Rosinach N, Bravo À, et al. DisGeNET: a discovery platform for the dynamical exploration of human diseases and their genes. Database (Oxford). 2015;2015:bav028. Published 2015 Apr 15. doi:10.1093/database/bav028. 
+3. 2021. DisGeNET. [https://www.disgenet.org/](https://www.disgenet.org/)
