@@ -89,3 +89,21 @@ Why are containers great for Bioiformatics?
 
 ### Reference
 * Steipe, B., & Isserlin, R. (2019). Docker. https://bcb420-2023.github.io/R_basics/index.html#docker
+
+# 0.2 Journal Template
+### Objective
+
+### Time Management
+
+Date Started:       
+Date Completed:     
+Estimated Time:    
+Actual Time:   
+
+### Workflow
+
+### Result
+
+### Conclusion
+
+### Reference
