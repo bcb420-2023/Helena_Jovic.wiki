@@ -1,3 +1,4 @@
+# Lecture Notes: Normalization
 ### Objective
 * Learn about the first steps of the analysis
 * Importance of normalization. Why do we need to normalize our data?
@@ -41,3 +42,19 @@ Need to check which changes have been made (check them on the same scale). We wi
 ### Reference
 
 Isserlin, Ruth. (2023). Week 4 Normalization and Identifier Mapping. _University of Toronto_.
+
+# A1: Apply Normalization
+### Objective
+* Prepare a Notebook that will produce a clean, normalized dataset that will be used for the remaining assignments in this course.
+
+### Time Management
+
+Date Started: 2022-02-12  
+Data Completed: 2022-02-13  
+Estimated Time: 3 hours  
+Actual Time: 5 hours 
+
+### Workflow
+* Used TMM normalization technique following procedure outline in lecture 4 part 2
+* Included box, density and MDS plots for comparison purposes of the orginal dataset and the normalized dataset
+* Did not find any outliers 
