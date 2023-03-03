@@ -1,5 +1,6 @@
+# Lecture Notes
 ### Objective
-* Data Exploration & Data standards - what are they and what are they good for?
+* Watch: Data Exploration & Data standards - what are they and what are they good for?
 * Example Data Set: BiomaRt example
 * Data Normalization: Why do we need to normalize out data?
 * What different types of distributions are there and why does this matter?
@@ -70,4 +71,22 @@ Filtering weakly expressed and non-informative features is very important. Make 
 * Learned about the dataset of interest
 * Played around with an example dataset
 
-### Reference
+# A1: Clean the data and map to HUGO symbols
+
+### Objective
+* Prepare a Notebook that will produce a clean, normalized dataset that will be used for the remaining assignments in this course.
+
+### Time Management
+
+Date Started: 2022-02-12  
+Data Completed: 2022-02-13  
+Estimated Time: 3 hours  
+Actual Time: 5 hours 
+
+### Workflow
+* Dataset already included HGNC gene symbols and EnsemblIDs, decided to map EnsemblIDs anyways using ensembl as a tool for identifier mapping.
+* This resulted in 670 identifiers that did not match to current HUGO mapping, which is about 5% of the total number of genes. I decided to remove these genes.
+* Dataset contained 3 genes that map to the same HGNC symbol (CYB561D2 has 2 duplicates, HSPA14 has 4 duplicates, COG8 has 2 duplicates. I decided to keep them in the dataset, to not harm the analysis. Removing duplicates can introduce differences where they don’t exist and potential bias on some algorithms. Since there are so few, I think keeping them or removing them would've been fine.
+
+### Issues
+* When downloading the supplemental files from GEO using the `getGEOSuppFiles` function, I continuously ran into issues where the second file would take too long to download and the script would quit. This happened using Docker as well. I solved this by using the `filter_regex = ".txt"` parameter in my code, to only download the relevant counts file for this assignment. 
