@@ -88,13 +88,20 @@ Actual Time: 30 minutes + time spent on previous tasks in assignment 1
 2. Complete all data cleaning and normalization techniques
 
 # Questions and Answers
-1. What are the control and test conditions of the dataset?
-2. Why is the dataset of interest to you?
-3. Were there expression values that were not unique for specific genes? How did you handle these?
-4. Were there expression values that could not be mapped to current HUGO symbols?
-5. How many outliers were removed?
-6. How did you handle replicates?
-7. What is the final coverage of your dataset?
+1. What are the control and test conditions of the dataset?  
+> The control condition in this dataset is the skin of healthy, HIV-negative controls (patient = HC, cell_type = SKIN . The test conditions are the skin samples of two cohorts of people living with HIV (PLWH): HIV “late ART” (HIVLA) and HIV “early ART” (HIVEA) (patient = A, cell_type = SKIN and cell_type = PBMC).
+2. Why is the dataset of interest to you?  
+> The skin is an important barrier against infections and cancer, and it is protected by a type of immune cells called resident memory T (Trm) cells. These cells are important for fighting infections and preventing cancer in the skin. People with HIV can have a weakened immune system, which puts them at a higher risk for certain types of cancer, including skin and mucosal cancers.The study found that people with HIV who were diagnosed late (when their immune system was already weak) had a permanent reduction in the number of Trm cells in their skin, even if they were taking medicine to treat their HIV. However, people who were diagnosed and started treatment earlier had a temporary reduction in Trm cells, but they eventually reconstituted (rebuilt) their Trm cell population. This highlights the importance of early diagnosis and treatment of HIV in order to prevent skin-confined immunodeficiency and reduce the risk of HPV-related malignancies.  
+3. Were there expression values that were not unique for specific genes? How did you handle these?  
+> Yes, there are 3 `Ensembl_IDs` that map to the same HGNC symbol (CYB561D2 has 2 duplicates, HSPA14 has 4 duplicates, COG8 has 2 duplicates. I have decided to keep them in the dataset, to not harm the analysis. Removing duplicates can introduce differences where they don't exist and potential bias on some algorithms.   
+4. Were there expression values that could not be mapped to current HUGO symbols?  
+> Yes, here are 491 identifiers that are not matched to current HUGO mapping, which is 3.9% of the total number of genes (not including genes of low count).  
+5. How many outliers were removed?  
+> No outliers were removed from the dataset. Original and normalized boxplots and density plots did not show significant variation to indicate the presence of any outliers.  
+6. How did you handle replicates?  
+> There are a maximum of 5 biological replicates for each of the three conditions in which the samples are tested. I grouped the replicates under the conditions they were tested in.  
+7. What is the final coverage of your dataset?  
+> A total of 46500 genes were removed from the dataset. The final dataset represents 20% of the original dataset. The number of samples remains 16.
 
 # Conclusion
 A total of 46500 genes were removed from the dataset. The final dataset represents 20% of the original dataset. The number of samples remains 16.
