@@ -1,4 +1,4 @@
-# Lecture Notes: Normalization
+# Lecture Notes
 ### Objective
 * Learn about the first steps of the analysis
 * Importance of normalization. Why do we need to normalize our data?
