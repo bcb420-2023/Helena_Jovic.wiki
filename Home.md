@@ -1,10 +1,21 @@
-## Welcome! 
-tags: [bcb420](https://github.com/bcb420-2023/Helena_Jovic/wiki/Category%3Abcb420)
+# Welcome! 
 
-This wiki will be used to document my progress in BCB420 Computational Systems Biology during the Winter 2023 term.
+> This wiki will be used to document my progress in BCB420 Computational Systems Biology during the Winter 2023 term.
 
 ### About me
-My name is Helena Jovic, and I am a 4th year undergraduate student at the University of Toronto pursuing a Specialist in Bioinformatics and Computational Biology. 
+> My name is Helena Jovic, and I am a 4th year undergraduate student at the University of Toronto pursuing a Specialist in Bioinformatics and Computational Biology. 
 
 ### Contact
-You may contact me by email at helena.jovic@mail.utoronto.ca.
+> I can be reached by email at helena.jovic@mail.utoronto.ca.
+
+# Assignments
+* [Assignment #1](https://github.com/bcb420-2023/Helena_Jovic/wiki/Assignment-%231)
+
+# Journal Entries
+* [Journal Entry #1: Docker](https://github.com/bcb420-2023/Helena_Jovic/wiki/Journal-Entry-%231:-Docker)  
+* [Journal Entry #2: Annotation](https://github.com/bcb420-2023/Helena_Jovic/wiki/Journal-Entry-%232:-Annotation)  
+* [Journal Entry #3: G:Profiler](https://github.com/bcb420-2023/Helena_Jovic/wiki/Journal-Entry-%233:-G:Profiler)   
+
+
+
+tags: [bcb420](https://github.com/bcb420-2023/Helena_Jovic/wiki/Category%3Abcb420)
