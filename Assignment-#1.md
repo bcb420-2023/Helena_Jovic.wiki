@@ -87,7 +87,7 @@ Actual Time: 30 minutes + time spent on previous tasks in assignment 1
 1. Read the paper
 2. Complete all data cleaning and normalization techniques
 
-### Questions and Answers
+# Questions and Answers
 1. What are the control and test conditions of the dataset?
 2. Why is the dataset of interest to you?
 3. Were there expression values that were not unique for specific genes? How did you handle these?
@@ -96,5 +96,5 @@ Actual Time: 30 minutes + time spent on previous tasks in assignment 1
 6. How did you handle replicates?
 7. What is the final coverage of your dataset?
 
-### Conclusion
+# Conclusion
 A total of 46500 genes were removed from the dataset. The final dataset represents 20% of the original dataset. The number of samples remains 16.
