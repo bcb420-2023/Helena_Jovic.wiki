@@ -15,7 +15,3 @@
 * [Journal Entry #1: Docker](https://github.com/bcb420-2023/Helena_Jovic/wiki/Journal-Entry-%231:-Docker)  
 * [Journal Entry #2: Annotation](https://github.com/bcb420-2023/Helena_Jovic/wiki/Journal-Entry-%232:-Annotation)  
 * [Journal Entry #3: G:Profiler](https://github.com/bcb420-2023/Helena_Jovic/wiki/Journal-Entry-%233:-G:Profiler)   
-
-
-
-tags: [bcb420](https://github.com/bcb420-2023/Helena_Jovic/wiki/Category%3Abcb420)
