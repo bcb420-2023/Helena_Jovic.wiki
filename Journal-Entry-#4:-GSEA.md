@@ -65,9 +65,8 @@ ii. How many genes in its leading edge?
 > PROCR
 
 ### References
-
-> Subramanian A, Tamayo P, Mootha VK, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A. 2005;102(43):15545-15550. doi:10.1073/pnas.0506580102
-> http://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html  
-> http://yulab-smu.top/biomedical-knowledge-mining-book/enrichment-overview.html
+1. http://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html   
+2. http://yulab-smu.top/biomedical-knowledge-mining-book/enrichment-overview.html  
+3. Subramanian A, Tamayo P, Mootha VK, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A. 2005;102(43):15545-15550. doi:10.1073/pnas.0506580102   
 
 
