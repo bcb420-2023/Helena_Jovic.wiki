@@ -9,7 +9,7 @@ Actual Time:
 
 ### Workflow
 1. Download the ranked [gene list](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
-2. Download geneset from Bader's lab geneset of symbols published at 1 March 2021 [geneset](http://download.baderlab.org/EM_Genesets/March_01_2021/Human/symbol/) containing GOBP all pathways but no IEA.
+2. Download geneset from Bader's lab geneset of symbols containing GOBP all pathways but no IEA [geneset](http://download.baderlab.org/EM_Genesets/March_01_2021/Human/symbol/) 
 3. Perform GSEA analysis by downloading software from [GSEA](https://www.gsea-msigdb.org/gsea/index.jsp)
 
 
