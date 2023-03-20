@@ -10,6 +10,7 @@
 
 # Assignments
 * [Assignment #1](https://github.com/bcb420-2023/Helena_Jovic/wiki/Assignment-%231)
+* [Assignment 2](https://github.com/bcb420-2023/Helena_Jovic/wiki/Assignment-%232)
 
 # Journal Entries
 * [Journal Entry #1: Docker](https://github.com/bcb420-2023/Helena_Jovic/wiki/Journal-Entry-%231:-Docker)  
