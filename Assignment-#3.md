@@ -7,7 +7,7 @@
 Date Started:  March 25, 2023  
 Date Completed:    
 Estimated Time: 15 hours  
-Actual Time: 23 hours  
+Actual Time: 25 hours  
 
 ### Introduction
 In A1, I sourced, cleaned and normalized dataset [GSE184320](https://0-www-ncbi-nlm-nih-gov.brum.beds.ac.uk/geo/query/acc.cgi?acc=GSE184320). This data is used in the study "Loss of skin and mucosal CXCR3+ resident memory T cells causes irreversible tissue-confined immunodeficiency in HIV". This data Includes 16 CD45+ cell samples sorted by type of tissue: skin and peripheral blood mononuclear cells. After cleaning, mapping and normalizing the data, 20% of the original data set remains for a total of 11895 genes.
