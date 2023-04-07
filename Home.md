@@ -21,7 +21,6 @@
 * [Journal Entry #4: GSEA](https://github.com/bcb420-2023/Helena_Jovic/wiki/Journal-Entry-%234:-GSEA)   
 
 ## Course Notes
-* [Expression Data](https://github.com/bcb420-2023/Helena_Jovic/wiki/2-Expression-Data)
 * [Data Cleaning](https://github.com/bcb420-2023/Helena_Jovic/wiki/3-Data-Cleaning)
 * [Data Normalization](https://github.com/bcb420-2023/Helena_Jovic/wiki/4-Data-Normalization)
 * [Differential Gene Expression](https://github.com/bcb420-2023/Helena_Jovic/wiki/5-Differential-Gene-Expression)
