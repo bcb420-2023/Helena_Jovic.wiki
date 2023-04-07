@@ -1,5 +1,9 @@
 All things interesting, relevant or useful. 
 
+# Reproducibility Nature Methods
+
+
+
 # Bioinformatics Market Forecast
 Welcome to the world of bioinformatics, where science and technology intersect to revolutionize the way we approach medicine and biotechnology. As we navigate the ever-changing landscape of healthcare, bioinformatics has emerged as a powerful tool in the development of new therapeutics and pharmaceuticals. I will be extracting some of the key insights from "Bioinformatics Market Share, Analysis Report and Region Forecast, 2022 - 2030" by Acumen Research and Consulting [Link to Article](https://www.globenewswire.com/en/news-release/2022/08/23/2503165/0/en/Bioinformatics-Market-Size-to-Attain-USD-46-129-Million-Value-By-2030-Growing-At-CAGR-16-2-from-2022-to-2030-Exclusive-Report-By-Acumen-Research-And-Consulting.html).
 
