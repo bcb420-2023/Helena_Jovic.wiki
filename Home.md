@@ -27,6 +27,6 @@
 * [Differential Gene Expression](https://github.com/bcb420-2023/Helena_Jovic/wiki/5-Differential-Gene-Expression)
 
 ## Insights
-* [Reproducibility Nature Methods](Reproducibility Nature Methods)
+* [Reproducibility Nature Methods](https://github.com/bcb420-2023/Helena_Jovic/wiki/Insights!#reproducibility-nature-methods)
 * [Outdated Gene Annotation Nature](https://github.com/bcb420-2023/Helena_Jovic/wiki/Insights!#outdated-gene-annotation-nature)
 * [Gene Set Enrichment Analysis Best Practices](https://github.com/bcb420-2023/Helena_Jovic/wiki/Insights!#gene-set-enrichment-analysis-best-practices)
